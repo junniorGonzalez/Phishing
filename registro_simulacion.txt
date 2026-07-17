@@ -1,0 +1,5 @@
+[2026-07-15 00:11:12] Usuario capturado en simulación: 0716256372981 | Clave enviada: Klrebsc123
+[2026-07-15 00:34:31] Usuario capturado en simulación: 0801200400563 | Clave enviada: JuaVald42
+[2026-07-15 12:26:42] Usuario capturado en simulación: miusuarioimportante | Clave enviada: MiPasswordSuperConfidencual010
+[2026-07-16 15:16:08] Usuario capturado en simulación: 23972459823596 | Clave enviada: Ahorita
+[2026-07-16 15:23:39] Usuario capturado en simulación: 888888888888 | Clave enviada: PASSWORDSUPERSEGURA

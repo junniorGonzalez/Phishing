@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  phishing-demo:
+    build: .
+    container_name: phishing-demo
+    ports:
+      - "8000:80"
+    volumes:
+      # Monta el registro fuera del contenedor para que persista y se leer fácil
+      - ./registro_simulacion.txt:/var/www/html/registro_simulacion.txt
+    restart: "no"
